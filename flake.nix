@@ -51,6 +51,8 @@
           buildInputs = with pkgs; [
             esp-dev.packages.${system}.esp-idf-full
           ];
+
+          IDF_TARGET = "esp32c6";
         };
       }
     );
