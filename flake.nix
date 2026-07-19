@@ -50,6 +50,7 @@
 
           buildInputs = with pkgs; [
             esp-dev.packages.${system}.esp-idf-full
+            xxd # Sound.h 
           ];
 
           IDF_TARGET = "esp32c6";
