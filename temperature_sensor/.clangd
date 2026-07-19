@@ -1,0 +1,4 @@
+CompileFlags:
+  Add: [-DESP32_C6, --target=riscv32-esp-elf]
+  CompilationDatabase: ./build/
+
